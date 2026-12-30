@@ -1,0 +1,13 @@
+# Imágenes subidas por usuarios
+uploads/*
+!uploads/.htaccess
+!uploads/productos/
+uploads/productos/*
+!uploads/productos/.gitkeep
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
